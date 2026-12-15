@@ -36,7 +36,7 @@ I work across data, AI, automation, and security-focused technology. I enjoy lea
 
 ## About my repository collection
 
-My repositories also include many **upstream forks** collected for learning across AI/ML, data, cybersecurity, embedded systems, Linux, and web development. Forks are upstream projects rather than original work; the [Repositories tab](https://github.com/harsh1991mishra?tab=repositories) contains the complete collection. GitHub allows up to **six pinned repositories**; the sections above organize my original projects by area, while pins highlight a small cross-section.
+My repositories also include many **upstream forks** collected for learning across AI/ML, data, cybersecurity, embedded systems, Linux, and web development. Forks are upstream projects rather than original work; the [Repositories tab](https://github.com/harsh1991mishra?tab=repositories) contains the complete collection. GitHub allows up to **six pinned repositories**, so the profile can only feature a small selection; the categories above organize my original projects by area.
 
 ## Connect
 
